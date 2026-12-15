@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356">
+<rect width="960" height="356" fill="#FFF7EA"/>
+<text x="24" y="40" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#4A2340">Sofia Mata — folha de expressões</text>
+<text x="936" y="40" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#7A5A6B">semente "aurora" · mesma identidade, 4 expressões</text>
+<g transform="translate(0 64)">
+<defs><linearGradient id="fundo0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D7F2"/><stop offset="1" stop-color="#6C4A8F"/></linearGradient></defs>
+<rect width="240" height="240" fill="url(#fundo0)"/>
+
+<rect x="106" y="164" width="28" height="36" rx="8" fill="#F0C8A0"/>
+<path d="M18 240 C28 198 70 182 120 182 C170 182 212 198 222 240 Z" fill="#3E6B4F"/>
+<path d="M102 184 L120 206 L138 184 L128 182 L120 192 L112 182 Z" fill="#FFFDF6"/>
+<circle cx="58" cy="122" r="12" fill="#F0C8A0"/><circle cx="182" cy="122" r="12" fill="#F0C8A0"/>
+<rect x="60" y="52" width="120" height="128" rx="26" fill="#F0C8A0"/>
+<circle cx="120" cy="30" r="20" fill="#6C4A8F"/><path d="M58 104 C56 54 84 40 120 40 C156 40 184 54 182 104 C172 70 150 60 120 60 C90 60 68 70 58 104 Z" fill="#6C4A8F"/>
+<ellipse cx="78" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/><ellipse cx="162" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/>
+<path d="M80 100 Q92 94 104 100" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><path d="M136 100 Q148 94 160 100" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="92" cy="118" rx="9" ry="10" fill="#FFFFFF"/><circle cx="92" cy="119" r="5.5" fill="#2E4A7A"/><circle cx="94" cy="116" r="1.8" fill="#FFFFFF"/><ellipse cx="148" cy="118" rx="9" ry="10" fill="#FFFFFF"/><circle cx="148" cy="119" r="5.5" fill="#2E4A7A"/><circle cx="150" cy="116" r="1.8" fill="#FFFFFF"/>
+<path d="M120 126 Q126 140 118 144" fill="none" stroke="#00000033" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M102 150 Q120 162 138 150" fill="none" stroke="#7A3B2E" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="58" rx="84" ry="15" fill="#8A5A2B"/><path d="M82 58 C82 26 158 26 158 58 Z" fill="#A66A33"/><rect x="82" y="48" width="76" height="9" fill="#5A3A22"/>
+</g><text x="120" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3A2C1C">neutro</text><g transform="translate(240 64)">
+<defs><linearGradient id="fundo1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D7F2"/><stop offset="1" stop-color="#6C4A8F"/></linearGradient></defs>
+<rect width="240" height="240" fill="url(#fundo1)"/>
+
+<rect x="106" y="164" width="28" height="36" rx="8" fill="#F0C8A0"/>
+<path d="M18 240 C28 198 70 182 120 182 C170 182 212 198 222 240 Z" fill="#3E6B4F"/>
+<path d="M102 184 L120 206 L138 184 L128 182 L120 192 L112 182 Z" fill="#FFFDF6"/>
+<circle cx="58" cy="122" r="12" fill="#F0C8A0"/><circle cx="182" cy="122" r="12" fill="#F0C8A0"/>
+<rect x="60" y="52" width="120" height="128" rx="26" fill="#F0C8A0"/>
+<circle cx="120" cy="30" r="20" fill="#6C4A8F"/><path d="M58 104 C56 54 84 40 120 40 C156 40 184 54 182 104 C172 70 150 60 120 60 C90 60 68 70 58 104 Z" fill="#6C4A8F"/>
+<ellipse cx="78" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/><ellipse cx="162" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/>
+<path d="M80 100 Q92 94 104 100" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><path d="M136 100 Q148 94 160 100" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><path d="M82 120 Q92 108 102 120" fill="none" stroke="#3A2C1C" stroke-width="4" stroke-linecap="round"/><path d="M138 120 Q148 108 158 120" fill="none" stroke="#3A2C1C" stroke-width="4" stroke-linecap="round"/>
+<path d="M120 126 Q126 140 118 144" fill="none" stroke="#00000033" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M96 146 Q120 176 144 146 Q120 158 96 146 Z" fill="#7A3B2E"/><path d="M108 160 Q120 168 132 160 Q120 164 108 160 Z" fill="#D97A6B"/>
+<ellipse cx="120" cy="58" rx="84" ry="15" fill="#8A5A2B"/><path d="M82 58 C82 26 158 26 158 58 Z" fill="#A66A33"/><rect x="82" y="48" width="76" height="9" fill="#5A3A22"/>
+</g><text x="360" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3A2C1C">feliz</text><g transform="translate(480 64)">
+<defs><linearGradient id="fundo2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D7F2"/><stop offset="1" stop-color="#6C4A8F"/></linearGradient></defs>
+<rect width="240" height="240" fill="url(#fundo2)"/>
+
+<rect x="106" y="164" width="28" height="36" rx="8" fill="#F0C8A0"/>
+<path d="M18 240 C28 198 70 182 120 182 C170 182 212 198 222 240 Z" fill="#3E6B4F"/>
+<path d="M102 184 L120 206 L138 184 L128 182 L120 192 L112 182 Z" fill="#FFFDF6"/>
+<circle cx="58" cy="122" r="12" fill="#F0C8A0"/><circle cx="182" cy="122" r="12" fill="#F0C8A0"/>
+<rect x="60" y="52" width="120" height="128" rx="26" fill="#F0C8A0"/>
+<circle cx="120" cy="30" r="20" fill="#6C4A8F"/><path d="M58 104 C56 54 84 40 120 40 C156 40 184 54 182 104 C172 70 150 60 120 60 C90 60 68 70 58 104 Z" fill="#6C4A8F"/>
+<ellipse cx="78" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/><ellipse cx="162" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/>
+<path d="M80 92 Q92 86 104 92" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><path d="M136 92 Q148 86 160 92" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><ellipse cx="92" cy="118" rx="11" ry="13" fill="#FFFFFF"/><circle cx="92" cy="119" r="5" fill="#2E4A7A"/><circle cx="94" cy="116" r="1.8" fill="#FFFFFF"/><ellipse cx="148" cy="118" rx="11" ry="13" fill="#FFFFFF"/><circle cx="148" cy="119" r="5" fill="#2E4A7A"/><circle cx="150" cy="116" r="1.8" fill="#FFFFFF"/>
+<path d="M120 126 Q126 140 118 144" fill="none" stroke="#00000033" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="156" rx="10" ry="13" fill="#7A3B2E"/>
+<ellipse cx="120" cy="58" rx="84" ry="15" fill="#8A5A2B"/><path d="M82 58 C82 26 158 26 158 58 Z" fill="#A66A33"/><rect x="82" y="48" width="76" height="9" fill="#5A3A22"/>
+</g><text x="600" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3A2C1C">surpreso</text><g transform="translate(720 64)">
+<defs><linearGradient id="fundo3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D7F2"/><stop offset="1" stop-color="#6C4A8F"/></linearGradient></defs>
+<rect width="240" height="240" fill="url(#fundo3)"/>
+
+<rect x="106" y="164" width="28" height="36" rx="8" fill="#F0C8A0"/>
+<path d="M18 240 C28 198 70 182 120 182 C170 182 212 198 222 240 Z" fill="#3E6B4F"/>
+<path d="M102 184 L120 206 L138 184 L128 182 L120 192 L112 182 Z" fill="#FFFDF6"/>
+<circle cx="58" cy="122" r="12" fill="#F0C8A0"/><circle cx="182" cy="122" r="12" fill="#F0C8A0"/>
+<rect x="60" y="52" width="120" height="128" rx="26" fill="#F0C8A0"/>
+<circle cx="120" cy="30" r="20" fill="#6C4A8F"/><path d="M58 104 C56 54 84 40 120 40 C156 40 184 54 182 104 C172 70 150 60 120 60 C90 60 68 70 58 104 Z" fill="#6C4A8F"/>
+<ellipse cx="78" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/><ellipse cx="162" cy="140" rx="11" ry="7" fill="#E88B7A" opacity="0.55"/>
+<path d="M80 100 Q92 94 104 100" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><path d="M136 98 Q148 92 160 98" fill="none" stroke="#6C4A8F" stroke-width="4.5" stroke-linecap="round"/><path d="M82 120 Q92 108 102 120" fill="none" stroke="#3A2C1C" stroke-width="4" stroke-linecap="round"/><ellipse cx="148" cy="118" rx="9" ry="10" fill="#FFFFFF"/><circle cx="148" cy="119" r="5.5" fill="#2E4A7A"/><circle cx="150" cy="116" r="1.8" fill="#FFFFFF"/>
+<path d="M120 126 Q126 140 118 144" fill="none" stroke="#00000033" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M98 150 Q124 166 146 146" fill="none" stroke="#7A3B2E" stroke-width="4.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="58" rx="84" ry="15" fill="#8A5A2B"/><path d="M82 58 C82 26 158 26 158 58 Z" fill="#A66A33"/><rect x="82" y="48" width="76" height="9" fill="#5A3A22"/>
+</g><text x="840" y="332" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3A2C1C">piscando</text>
+</svg>
