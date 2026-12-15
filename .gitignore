@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/
+coverage/
+avatar-*.svg
+expressoes-*.svg
+.DS_Store
